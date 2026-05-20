@@ -163,7 +163,7 @@ void main() {
 
         scene.add(new THREE.Mesh(geometry, material));
 
-        document.getElementById("id0").addEventListener("click", () => { console.log("suma klik"); material.uniforms.u_connect.value = 0; });
+        document.getElementById("id0").addEventListener("click", () => { material.uniforms.u_connect.value = 0; });
         document.getElementById("id1").addEventListener("click", () => { material.uniforms.u_connect.value = 1; });
         document.getElementById("id2").addEventListener("click", () => { material.uniforms.u_connect.value = 2; });
 
